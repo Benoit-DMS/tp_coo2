@@ -95,7 +95,7 @@ class PointDeVente(models.Model):
 
 
 class Facture(models.Model):
-    quantite_produits = models.ForeignKey("QuantiteProduit")
+    quantite_produits = models.ForeignKey("QuantiteProduit", on_delete=models.PROTECT)
     reduction = models.FloatField()
     Point_de_vente = models.ManyToManyField("PointDeVente")
     client = models.CharField()
