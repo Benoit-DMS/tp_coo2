@@ -7,7 +7,9 @@ authors = [
     { name = "Benoit_DMS", email = "beno.demoussy.jbdb@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "django>=6.1.1",
+]
 
 [project.scripts]
 tp-coo2 = "tp_coo2:main"
