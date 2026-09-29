@@ -1,0 +1,17 @@
+[project]
+name = "tp-coo2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Benoit_DMS", email = "beno.demoussy.jbdb@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+tp-coo2 = "tp_coo2:main"
+
+[build-system]
+requires = ["uv_build>=0.12.20,<0.13.0"]
+build-backend = "uv_build"
