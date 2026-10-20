@@ -12,3 +12,5 @@ class MachineModelTests(TestCase):
             nom="CNC", prix=28000, duree_de_vie=20, cout_maintenance=1500, superficie=5
         )
         self.assertEqual(Machine.objects.count(), 1)
+
+        

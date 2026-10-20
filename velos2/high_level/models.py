@@ -73,6 +73,9 @@ class QuantiteMachine(models.Model):
     machine = models.ForeignKey("Machine", blank=True, null=True, on_delete=models.PROTECT)
     nombre = models.IntegerField()
 
+    def __str__(self):
+            return self.machine
+
     def json(self):
         return{
             "machine": self.machine,
