@@ -257,7 +257,7 @@ class PointDeVente(models.Model):
     nom = models.CharField(max_length=100)
     lieu = models.ForeignKey("Lieu", on_delete=models.PROTECT, blank=True, null=True)
     heures_de_travail = models.FloatField()
-    stock = models.ManyToManyField("Stock")
+    stock = models.ForeignKey("Stock", on_delete=models.PROTECT, blank=True, null=True)
 
     def __str__(self):
         return self.nom
